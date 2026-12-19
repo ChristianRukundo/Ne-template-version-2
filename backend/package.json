@@ -4,8 +4,8 @@
   "description": "Backend for Inventory Management System",
   "main": "server.js",
   "scripts": {
-    "start": "node init && node server.js",
-    "dev": "node init && nodemon server.js",
+    "start": "node initiate && node server.js",
+    "dev": "node initiate && nodemon server.js",
     "migrate": "prisma migrate dev",
     "seed": "node prisma/seed.js"
   },
